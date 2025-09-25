@@ -1,0 +1,2 @@
+# Ausbildung_Absclussprojekt
+Seminarhaus Kloster Schwarzenfels
